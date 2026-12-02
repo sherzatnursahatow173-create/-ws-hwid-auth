@@ -1,5 +1,10 @@
 {
-  "approved_hwids": [
-    "WS-BFD6FE45-B160987D"
-  ]
+  "users": [
+    {
+      "hwid": "WS-66CEB754-C6C0C7B0",
+      "role": "admin",
+      "active": true
+    }
+  ],
+  "blocked_hwids": []
 }
