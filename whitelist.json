@@ -2,9 +2,27 @@
   "users": [
     {
       "hwid": "WS-66CEB754-C6C0C7B0",
-      "role": "admin",
+      "role": "owner",
       "active": true
     }
   ],
-  "blocked_hwids": []
+  "blocked_hwids": [],
+  "activity_logs": [],
+  "announcement": {
+    "id": "v2_update_01",
+    "enabled": false,
+    "title": {
+      "tk": "Täze wersiýa çykdy!",
+      "tr": "Yeni sürüm çıktı!",
+      "en": "New version available!",
+      "ru": "Вышла новая версия!"
+    },
+    "message": {
+      "tk": "Wifi Stresser täze wersiýasy täzelendi.",
+      "tr": "Wifi Stresser yeni sürümü güncellendi.",
+      "en": "A new version of Wifi Stresser is out.",
+      "ru": "Вышло обновление Wifi Stresser."
+    },
+    "url": "https://t.me/Turkmen_codder"
+  }
 }
