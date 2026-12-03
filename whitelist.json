@@ -2,14 +2,31 @@
   "users": [
     {
       "hwid": "WS-66CEB754-C6C0C7B0",
+      "clickName": "OWNER • WS-66CEB754 [128.1.121.95]",
       "role": "owner",
-      "active": true
+      "active": true,
+      "ip": "128.1.121.95",
+      "gatewayIp": "192.168.1.1",
+      "lang": "tk",
+      "lastSeen": "2026-12-03T16:04:09.164Z",
+      "meta": {
+        "platform": "Linux aarch64",
+        "cores": 8,
+        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like "
+      }
     },
     {
       "hwid": "WS-B6BAFACD-475E9C8D",
+      "clickName": "USER • WS-B6BAFACD",
       "role": "user",
-      "active": true
+      "active": true,
+      "ip": "",
+      "gatewayIp": "",
+      "lang": "tk",
+      "lastSeen": "",
+      "meta": null
     }
   ],
-  "blocked_hwids": []
+  "blocked_hwids": [],
+  "announcement": null
 }
