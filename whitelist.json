@@ -25,6 +25,17 @@
       "lang": "tk",
       "lastSeen": "",
       "meta": null
+    },
+    {
+      "hwid": "WS-D8B23F3C-165FF816",
+      "clickName": "USER • WS-D8B23F3C",
+      "role": "user",
+      "active": true,
+      "ip": "",
+      "gatewayIp": "",
+      "lang": "tk",
+      "lastSeen": "2026-12-03T16:12:12.229Z",
+      "meta": null
     }
   ],
   "blocked_hwids": [],
