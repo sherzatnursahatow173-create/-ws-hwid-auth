@@ -9,6 +9,11 @@
       "hwid": "WS-1384D2AC-4F7E70D6",
       "role": "user",
       "active": true
+    },
+    {
+      "hwid": "CFFFF",
+      "role": "user",
+      "active": true
     }
   ],
   "blocked_hwids": []
