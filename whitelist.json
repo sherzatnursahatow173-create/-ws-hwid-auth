@@ -8,7 +8,7 @@
     {
       "hwid": "WS-1384D2AC-4F7E70D6",
       "role": "user",
-      "active": true
+      "active": false
     },
     {
       "hwid": "CFFFF",
@@ -16,5 +16,7 @@
       "active": true
     }
   ],
-  "blocked_hwids": []
+  "blocked_hwids": [
+    "WS-1384D2AC-4F7E70D6"
+  ]
 }
