@@ -1,61 +1,10 @@
 {
   "users": [
     {
-      "hwid": "WS-66CEB754-C6C0C7B0",
-      "clickName": "OWNER • WS-66CEB754 [128.1.121.45]",
+      "hwid": "WS-4013BCB4-30347EF8",
       "role": "owner",
-      "active": true,
-      "ip": "128.1.121.45",
-      "gatewayIp": "192.168.1.1",
-      "lang": "tk",
-      "lastSeen": "2026-12-04T08:49:38.889Z",
-      "meta": {
-        "platform": "Linux aarch64",
-        "cores": 8,
-        "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like "
-      }
-    },
-    {
-      "hwid": "WS-B6BAFACD-475E9C8D",
-      "clickName": "USER • WS-B6BAFACD",
-      "role": "user",
-      "active": true,
-      "ip": "",
-      "gatewayIp": "",
-      "lang": "tk",
-      "lastSeen": "",
-      "meta": null
-    },
-    {
-      "hwid": "WS-D8B23F3C-165FF816",
-      "clickName": "BLOCKED • USER • WS-D8B23F3C",
-      "role": "user",
-      "active": false,
-      "ip": "",
-      "gatewayIp": "",
-      "lang": "tk",
-      "lastSeen": "2026-12-03T16:12:12.229Z",
-      "meta": null
+      "active": true
     }
   ],
-  "blocked_hwids": [
-    "WS-D8B23F3C-165FF816"
-  ],
-  "announcement": {
-    "id": "notice_1796374239391",
-    "enabled": true,
-    "title": {
-      "tk": "Habar",
-      "tr": "Habar",
-      "en": "Habar",
-      "ru": "Habar"
-    },
-    "message": {
-      "tk": "Test",
-      "tr": "Test",
-      "en": "Test",
-      "ru": "Test"
-    },
-    "url": "https://t.me/modder7z"
-  }
+  "blocked_hwids": []
 }
