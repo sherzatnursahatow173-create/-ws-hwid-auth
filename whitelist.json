@@ -28,9 +28,9 @@
     },
     {
       "hwid": "WS-D8B23F3C-165FF816",
-      "clickName": "USER • WS-D8B23F3C",
+      "clickName": "BLOCKED • USER • WS-D8B23F3C",
       "role": "user",
-      "active": true,
+      "active": false,
       "ip": "",
       "gatewayIp": "",
       "lang": "tk",
@@ -38,7 +38,9 @@
       "meta": null
     }
   ],
-  "blocked_hwids": [],
+  "blocked_hwids": [
+    "WS-D8B23F3C-165FF816"
+  ],
   "announcement": {
     "id": "notice_1796374239391",
     "enabled": true,
